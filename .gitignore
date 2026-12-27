@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# User-specific configuration and runtime state
+deck_config.json
+current_state.json
+
+# User-uploaded / extracted icons (keep only built-in icon_*.png assets)
+Icons/*
+!Icons/icon_*.png
+
+# Local shortcuts folder
+shortcut/
+
+# Logs and temporary files
+*.log
+log.txt
+*.tmp
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

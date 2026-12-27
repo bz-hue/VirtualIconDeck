@@ -1,0 +1,46 @@
+{
+  "root": {
+    "items": [
+      {
+        "id": "sample_folder_tools",
+        "type": "folder",
+        "name": "Tools",
+        "target": "tools",
+        "icon": "icon_folder.png",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "id": "sample_web_google",
+        "type": "web",
+        "name": "Google",
+        "target": "https://www.google.com",
+        "icon": "icon_web.png",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "id": "sample_action_trash",
+        "type": "action",
+        "name": "Empty Trash",
+        "target": "empty_trash",
+        "icon": "icon_trash.png",
+        "row": 0,
+        "col": 2
+      }
+    ]
+  },
+  "tools": {
+    "items": [
+      {
+        "id": "sample_notepad",
+        "type": "shortcut",
+        "name": "Notepad",
+        "target": "notepad.exe",
+        "icon": "icon_gear.png",
+        "row": 0,
+        "col": 2
+      }
+    ]
+  }
+}

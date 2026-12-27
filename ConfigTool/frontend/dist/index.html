@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Icon Deck Configuration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-content">
+                <h1>Virtual Icon Deck</h1>
+                <p>配置のカスタマイズや機能の割り当てを行います</p>
+            </div>
+            <div class="header-actions">
+                <button id="btn-save" class="btn btn-primary">保存 (Save)</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="sidebar">
+                <h2>Folders</h2>
+                <ul id="folder-list" class="folder-list">
+                    <!-- Folders will be populated here -->
+                </ul>
+                <button id="btn-new-folder" class="btn btn-secondary">New Folder</button>
+            </div>
+
+            <div class="deck-workspace">
+                <div class="deck-header">
+                    <h2 id="current-folder-title">Root</h2>
+                </div>
+                <div class="grid-container" id="deck-grid">
+                    <!-- 9x4 Grid items will be generated here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for editing an icon -->
+    <div id="edit-modal" class="modal hidden">
+        <div class="modal-content glass-panel">
+            <h2 id="modal-title">Edit Icon</h2>
+            <form id="edit-form">
+                <input type="hidden" id="edit-row">
+                <input type="hidden" id="edit-col">
+                
+                <div class="form-group">
+                    <label for="edit-type">Type</label>
+                    <select id="edit-type">
+                        <option value="empty">Empty</option>
+                        <option value="shortcut">App / Shortcut</option>
+                        <option value="web">Web Shortcut</option>
+                        <option value="folder">Folder</option>
+                        <option value="action">Action</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="group-name">
+                    <label for="edit-name">Name</label>
+                    <input type="text" id="edit-name" placeholder="Display Name">
+                </div>
+
+                <div class="form-group" id="group-target">
+                    <label for="edit-target" id="label-edit-target">Target Path / URI</label>
+                    <div class="target-input-row">
+                        <input type="text" id="edit-target" placeholder="C:\Path\To\App.exe or steam://...">
+                        <button type="button" id="btn-fetch-favicon" class="btn btn-secondary btn-compact hidden">ファビコン取得</button>
+                    </div>
+                    <p id="target-hint" class="form-hint hidden"></p>
+                    <select id="edit-folder-select" class="hidden">
+                        <!-- Options populated via JS -->
+                    </select>
+                </div>
+                <div class="form-group" id="group-action">
+                    <label for="edit-action-select">Action ID</label>
+                    <select id="edit-action-select" disabled>
+                        <option value="" disabled selected></option>
+                        <!-- Options populated via JS -->
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-icon">Icon Image</label>
+                    <div class="icon-upload-area">
+                        <img id="edit-icon-preview" src="" alt="Preview" class="hidden">
+                        <input type="file" id="edit-icon-file" accept="image/*">
+                        <input type="hidden" id="edit-icon-filename">
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" id="btn-modal-cancel" class="btn btn-secondary">Cancel</button>
+                    <button type="button" id="btn-modal-delete" class="btn btn-danger">Delete</button>
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js?v=9"></script>
+</body>
+</html>
+
+
