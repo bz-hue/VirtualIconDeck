@@ -2,7 +2,7 @@
 
 Windows のデスクトップ上に **9×4 グリッドのアイコンランチャー & 検索バー** を表示できる、[Rainmeter](https://www.rainmeter.net/) スキン + Web ベース設定ツール（FastAPI）のセットです。
 
-Stream Deck のような階層フォルダ型のランチャーをデスクトップ上で手軽にカスタマイズできます。
+階層フォルダ型のアイコンランチャーをデスクトップ上で手軽にカスタマイズできます。
 
 ## 主な機能
 
@@ -14,13 +14,14 @@ Stream Deck のような階層フォルダ型のランチャーをデスクト�
   - **Web Shortcut**: 任意の URL を登録し、既定ブラウザで開く（ワンクリックでサイトのファビコンを自動取得可能）
   - **Folder**: 作成した仮想フォルダへの移動ボタン
   - **Action**: Python スクリプトで定義したカスタムシステム操作を実行（詳細は [ADD_NEW_ACTION_GUIDE.md](ADD_NEW_ACTION_GUIDE.md) を参照）
-- **クイック検索バー**: デッキ下部の検索欄から Google 検索 / Gemini / Windows PC 内検索を実行
+- **クイック検索バー**: デッキ下部の検索欄から Google 検索 / Gemini / Windows PC 内検索を実行（Gemini へのプロンプト自動送信には後述のブラウザ拡張機能が必要です）
 
 ## 動作環境
 
 - Windows 10 / 11
 - [Rainmeter](https://www.rainmeter.net/)
 - Python 3.10 以上（`python` および `pip` に PATH が通っていること）
+- （任意）Gemini 検索ボタンからプロンプトを自動入力・送信したい場合は、Chromium 系ブラウザに [Send to Gemini](https://chromewebstore.google.com/detail/send-to-gemini/gklmoobnblcdiglifjmdilofgndghmml) 拡張機能を導入してください（公式の Web 版 Gemini 単体では `?prompt=` パラメータが自動入力されません）
 
 ## セットアップ手順
 

@@ -11,10 +11,10 @@
         "col": 0
       },
       {
-        "id": "sample_web_google",
+        "id": "sample_web_example",
         "type": "web",
-        "name": "Google",
-        "target": "https://www.google.com",
+        "name": "Example Site",
+        "target": "https://example.com",
         "icon": "icon_web.png",
         "row": 0,
         "col": 1

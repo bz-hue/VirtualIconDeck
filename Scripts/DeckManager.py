@@ -11,7 +11,7 @@ ICONS_DIR = os.path.join(BASE_DIR, "Icons")
 
 
 def get_documents_dir() -> str:
-    """Resolve the user's Windows Documents directory (supports OneDrive redirection)."""
+    """Resolve the user's Windows Documents directory (supports folder redirection)."""
     if os.name == "nt":
         try:
             buf = ctypes.create_unicode_buffer(260)

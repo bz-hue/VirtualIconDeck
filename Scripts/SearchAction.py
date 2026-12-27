@@ -21,6 +21,7 @@ def main():
         webbrowser.open(url)
 
     elif action == "gemini":
+        # Note: ?prompt= auto-fill requires the "Send to Gemini" browser extension
         encoded_query = urllib.parse.quote(query)
         url = f"https://gemini.google.com/app?prompt={encoded_query}"
         webbrowser.open(url)

@@ -70,6 +70,6 @@ def do_empty_trash():
 ```python
 def do_work_mode():
     import webbrowser
-    webbrowser.open("https://calendar.google.com")
+    webbrowser.open("https://example.com")
     subprocess.Popen(["notepad.exe"])
 ```
