@@ -64,7 +64,8 @@ VirtualIconDeck/
 ├── Scripts/                    # Rainmeter から呼び出される Python スクリプト
 │   ├── ActionHandler.py        # アイコンクリック時の実行処理 & カスタムアクション定義
 │   ├── DeckManager.py          # deck_config.json から Rainmeter の Meters.inc を生成
-│   └── SearchAction.py         # 下部検索バーの実行処理
+│   ├── SearchAction.py         # 下部検索バーの実行処理
+│   └── SetupSkin.py            # Rainmeter スキン配置（UTF-16 LE 変換・パス設定）スクリプト
 ├── ADD_NEW_ACTION_GUIDE.md     # カスタムアクション追加ガイド
 ├── deck_config.example.json    # サンプル設定ファイル
 ├── requirements.txt            # Python 依存ライブラリ
